@@ -1,8 +1,8 @@
 # Prabudeva Udayasooriyan
 
-**AI Automation & Full-Stack Engineer** · Dubai, UAE · Available now
+**AI Solutions Engineer · Azure Cloud & Security · Founder** · Dubai, UAE · Available now
 
-I build LLM apps, AI agents and web platforms end to end, and run them in production on Azure.
+I build AI agents, automations and web platforms from idea to release, on Azure with security built in, then grow them with SEO, social and ads.
 
 **[prabud0401.github.io](https://prabud0401.github.io/)** — portfolio, CV and project pages
 
