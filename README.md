@@ -4,6 +4,8 @@
 
 I build AI agents, automations and web platforms from idea to release, on Azure with security built in, then grow them with SEO, social and ads.
 
+I work well with people and technology: I teach, I can manage a project and a team, and I keep learning.
+
 **[prabud0401.github.io](https://prabud0401.github.io/)** — portfolio, CV and project pages
 
 ## Featured projects
