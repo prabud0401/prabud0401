@@ -46,7 +46,7 @@ AI agents · LLM applications · RAG · MCP · Python automation · Full-stack w
 
 ## Links
 
-[Portfolio](https://prabud0401.github.io/) · [LinkedIn](https://www.linkedin.com/in/prabudeva-udayasooriyan-1484b7263) · [Dev.to](https://dev.to/prabud0401) · [Medium](https://medium.com/@prabudeva817) · [About.me](https://about.me/prabudeva) · [X](https://x.com/im_dprabu)
+[Portfolio](https://prabud0401.github.io/) · [LinkedIn](https://www.linkedin.com/in/prabudeva-udayasooriyan-1484b7263) · [Dev.to](https://dev.to/prabud0401) · [Medium](https://medium.com/@prabudeva817) · [About.me](https://about.me/prabudeva) · [YouTube](https://www.youtube.com/@im_motiver) · [X](https://x.com/im_dprabu)
 
 ## Contact
 
